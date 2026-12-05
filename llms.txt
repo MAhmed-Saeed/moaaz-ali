@@ -7,9 +7,9 @@ Research: fruit physiology, postharvest technology and edible coatings, plant nu
 Key facts (from his CV, November 2026): 98 published papers, 34 as first, co-first or corresponding author; 3,000+ citations, h-index 33, i10-index 64 (Google Scholar); cumulative impact factor above 400. Editorial board member of BMC Plant Biology and BMC Agriculture; guest editor for Horticulturae and Plants. Springer Nature Editor of Distinction Award 2025 & 2026.
 
 ## Pages
-- [Home](https://mahmed-saeed.github.io/moaaz-ali/): profile, research themes, record, positions, projects, service, contact
-- [Publications](https://mahmed-saeed.github.io/moaaz-ali/#publications): full list with DOIs, filterable by role, topic, year and co-author
-- [Research](https://mahmed-saeed.github.io/moaaz-ali/#research), [Dimensions](https://mahmed-saeed.github.io/moaaz-ali/#dimensions), [Experience](https://mahmed-saeed.github.io/moaaz-ali/#experience), [FAQ](https://mahmed-saeed.github.io/moaaz-ali/#faq), [Contact](https://mahmed-saeed.github.io/moaaz-ali/#contact)
+- [Home](https://moaaz-ali.pages.dev/): profile, research themes, record, positions, projects, service, contact
+- [Publications](https://moaaz-ali.pages.dev/#publications): full list with DOIs, filterable by role, topic, year and co-author
+- [Research](https://moaaz-ali.pages.dev/#research), [Dimensions](https://moaaz-ali.pages.dev/#dimensions), [Experience](https://moaaz-ali.pages.dev/#experience), [FAQ](https://moaaz-ali.pages.dev/#faq), [Contact](https://moaaz-ali.pages.dev/#contact)
 
 ## Identifiers
 - ORCID: https://orcid.org/0000-0002-3092-6328

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mahmed-saeed.github.io/moaaz-ali/sitemap.xml
+Sitemap: https://moaaz-ali.pages.dev/sitemap.xml
